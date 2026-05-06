@@ -11,3 +11,4 @@ Key Features:
 This application does not collect or store any personal data. It is designed with user privacy and simplicity in mind.
 
 For any questions or support, please contact us at: IBRAHIMELSAID902@GMAIL.com
+ 
